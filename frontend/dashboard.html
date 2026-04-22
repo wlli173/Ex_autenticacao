@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Protegido</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <nav class="navbar">
+            <h1>🔒 Área Protegida</h1>
+            <button id="logoutBtn" class="logout-btn">Sair</button>
+        </nav>
+        
+        <div class="dashboard-content">
+            <div class="welcome-card">
+                <h2>Bem-vindo(a)!</h2>
+                <div id="userInfo" class="user-info">
+                    <div class="loading">Carregando informações do usuário...</div>
+                </div>
+            </div>
+            
+            <div class="protected-content">
+                <h3>Conteúdo Exclusivo</h3>
+                <div id="exclusiveContent" class="content-card">
+                    <div class="loading">Carregando conteúdo protegido...</div>
+                </div>
+            </div>
+            
+            <div class="session-info">
+                <h3>Informações da Sessão</h3>
+                <div id="sessionData" class="session-card">
+                    <div class="loading">Carregando dados da sessão...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
